@@ -35,6 +35,7 @@ The two main-guide arms are symmetrical with respect to the auxiliary arm. If po
 | Auxiliary (E) arm | Equal split into arms 1 and 2, 180° out of phase |
 | Arms 1 and 2 (equal, in phase) | Signals subtract at the E-arm |
 | Function | Subtractor / differencer, series tee |
+<img width="2103" height="1506" alt="image" src="https://github.com/user-attachments/assets/66b2af16-2eab-4500-bca5-a5a4544ff346" />
 
 ---
 
